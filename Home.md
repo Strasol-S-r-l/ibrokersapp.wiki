@@ -4,4 +4,4 @@
 Aquí podras encontrar todo lo referente a esta app.
 
 - Info
-- [CI/CD Config](CI/CD)
+- [CI/CD Config](CI_CD)
