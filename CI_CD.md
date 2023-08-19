@@ -11,6 +11,13 @@ Implementación Continua (CD): Implementación Continua lleva la Entrega Continu
 
 En resumen, CI/CD se refiere a la automatización y optimización de todo el ciclo de vida del desarrollo de software, desde la escritura del código hasta la implementación en producción. Estas prácticas buscan mejorar la calidad del software, acortar los ciclos de desarrollo, reducir el riesgo y aumentar la eficiencia al eliminar tareas manuales repetitivas y propensas a errores.
 
-## Android
+## Direccion de las tiendas
 
-## Ios
+### Android
+- [Android developper](https://developers.google.com/profile/u/116375548336214371252?hl=es-419)
+
+### Ios
+- [Apple Conect](https://appstoreconnect.apple.com/)
+- [Developer Apple](https://developer.apple.com/account)
+
+
