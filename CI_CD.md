@@ -15,12 +15,19 @@ En resumen, CI/CD se refiere a la automatización y optimización de todo el cic
 ## Objetivo
 - Realizar un **CI/CD** para el despliege automatico de mi aplicacion en las tiendas de Android y de Ios.
 
-## Direccion de las tiendas
 
-### Android
-- [Android developper](https://developers.google.com/profile/u/116375548336214371252?hl=es-419)
+## Android
+- Direccion de la tienda de android, [Android developper](https://developers.google.com/profile/u/116375548336214371252?hl=es-419)
 
-### Ios
-- [Apple Conect](https://appstoreconnect.apple.com/)
-- [Developer Apple](https://developer.apple.com/account)
+### Para realizar la integracion continua con la tienda de android tenemos los siguientes requerimientos.
+- 
+
+
+## Ios
+- Direccion a la app estore connetc [Apple Conect](https://appstoreconnect.apple.com/)
+- Direccion a la app developper [Developer Apple](https://developer.apple.com/account)
+
+### Para realizar la integracion continua con la tienda de apple tenemos los siguientes requerimientos.
+- 
+
 
