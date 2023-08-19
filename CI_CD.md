@@ -1,6 +1,7 @@
 # Configuración de CI/CD
 
 ## Introducción
+
 **CI/CD** es un acrónimo que se refiere a las prácticas de desarrollo de software conocidas como *Integración Continua (CI) y Entrega Continua/Implementación Continua (CD).* Estas prácticas se utilizan para automatizar y agilizar el proceso de desarrollo, pruebas y entrega de software. Aquí está el significado de cada uno de estos términos:
 
 **Integración Continua (CI):** CI se refiere a la práctica de combinar y verificar automáticamente el código de varios miembros del equipo de desarrollo en un repositorio compartido varias veces al día. El objetivo es detectar y resolver problemas de integración temprano, en lugar de esperar hasta el final del ciclo de desarrollo. Esto se logra a través de la automatización de compilaciones, pruebas y análisis de código. Cuando el código se integra continuamente, se minimizan los conflictos y se mantiene un flujo constante de desarrollo.
