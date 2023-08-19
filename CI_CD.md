@@ -12,6 +12,9 @@
 
 En resumen, CI/CD se refiere a la automatización y optimización de todo el ciclo de vida del desarrollo de software, desde la escritura del código hasta la implementación en producción. Estas prácticas buscan mejorar la calidad del software, acortar los ciclos de desarrollo, reducir el riesgo y aumentar la eficiencia al eliminar tareas manuales repetitivas y propensas a errores.
 
+## Objetivo General
+- Realizar un **CI/CD** para el despliege automatico de mi aplicacion en las tiendas de Android y de Ios.
+
 ## Direccion de las tiendas
 
 ### Android
@@ -20,5 +23,4 @@ En resumen, CI/CD se refiere a la automatización y optimización de todo el cic
 ### Ios
 - [Apple Conect](https://appstoreconnect.apple.com/)
 - [Developer Apple](https://developer.apple.com/account)
-
 
